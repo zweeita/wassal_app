@@ -11,9 +11,6 @@ android {
     compileSdk = 36
     ndkVersion = "27.0.12077973"
 
-    // هذا السطر يحل مشكلة مسار APK
-    buildDir = file("${rootProject.buildDir}/${project.name}")
-
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -25,7 +22,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.wassal_app"
-        minSdk = flutter.minSdkVersion
+        minSdk = 21
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
